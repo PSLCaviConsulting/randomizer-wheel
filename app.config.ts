@@ -13,10 +13,10 @@ const schemeFromBundleId = `manus${timestamp}`;
 const env = {
   // App branding - update these values directly (do not use env vars)
   appName: 'Randomizer Wheel',
-  appSlug: 'randomizer-wheel',
+  appSlug: '{{project_name}}',
   // S3 URL of the app logo - set this to the URL returned by generate_image when creating custom logo
   // Leave empty to use the default icon from assets/images/icon.png
-  logoUrl: '',
+  logoUrl: 'https://manus-file-store.s3.us-west-1.amazonaws.com/image_generation/6e9e3e2f-6f06-4a7f-8e4c-4e0c3b5e3e3e.png',
   scheme: schemeFromBundleId,
   iosBundleId: bundleId,
   androidPackage: bundleId,
